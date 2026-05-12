@@ -17,7 +17,7 @@ class ColorGame(Game):
     def data_column(self): return "colors"
 
     @property
-    def url_slug(self): return "color"
+    def url_slug(self): return ""
 
     @property
     def label(self): return "Color"

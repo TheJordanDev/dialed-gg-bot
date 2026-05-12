@@ -91,6 +91,10 @@ class Commands:
     async def refresh_score(self, session, interaction, headers):
         _, game_type, code = interaction["data"]["custom_id"].split(":", 2)
         scores = await GameManager.get_scores(session, code, game_type)
+
+        # Sort the scores by score descending, then by creation time ascending
+        scores.sort(key=lambda s: (-s["score"], s["created_at"]))
+
         game = GAMES[game_type]
 
         await session.post(

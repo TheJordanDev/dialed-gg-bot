@@ -29,6 +29,7 @@ TIME_HEADERS  = _headers(TIME_SUPABASE_KEY)
 
 AUDIO_CHALLENGES_URL = f"{AUDIO_SUPABASE_URL}/rest/v1/challenges"
 AUDIO_SCORES_URL     = f"{AUDIO_SUPABASE_URL}/rest/v1/challenge_scores"
+
 COLOR_CHALLENGES_URL = f"{COLOR_SUPABASE_URL}/rest/v1/challenges"
 COLOR_SCORES_URL     = f"{COLOR_SUPABASE_URL}/rest/v1/challenge_scores"
 
