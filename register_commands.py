@@ -16,7 +16,8 @@ httpx.post(
                 "choices": [
                     {"name": "Audio", "value": "audio"},
                     {"name": "Color", "value": "color"},
-                    {"name": "Time",  "value": "time"}
+                    {"name": "Time",  "value": "time"},
+                    {"name": "Shape", "value": "shape"}
                 ]
             },
             {
@@ -26,7 +27,8 @@ httpx.post(
                 "required": True,
                 "choices": [
                     {"name": "Easy", "value": "easy"},
-                    {"name": "Hard", "value": "hard"}
+                    {"name": "Hard", "value": "hard"},
+                    {"name": "Brutal", "value": "brutal"}
                 ]
             }
         ]

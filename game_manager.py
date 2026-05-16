@@ -2,6 +2,7 @@ import random
 from games.audio import AudioGame
 from games.color import ColorGame
 from games.time import TimeGame
+from games.shape import ShapeGame
 
 _CHARS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
 
@@ -9,6 +10,7 @@ GAMES = {
     "audio": AudioGame(),
     "color": ColorGame(),
     "time":  TimeGame(),
+    "shape": ShapeGame()
 }
 
 
